@@ -1,0 +1,1 @@
+﻿# BLACKDJASSA CI - Applications Android
